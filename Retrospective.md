@@ -19,5 +19,7 @@ Story Points Accuracy:
 * The team underestimated the entirety of the project. 
 
 Allocation of Time:
+* Estimated Time ~24 hours
+* Actual Time ~34 hours
 * The team need to spend less time planning, and more time on developing.
 * The time spent more time cramming at the end of project due to bad time management and issues ran into during development.
